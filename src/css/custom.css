@@ -1,0 +1,123 @@
+.pre-loader{
+	/* background: #ffffff; */
+  background: rgba(255,255,255, 0.7);
+	background-position: center center;
+	background-size: 13%;
+	position: fixed;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 12345;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+}
+.pre-loader .loader-logo{
+	padding-bottom: 15px;
+}
+.pre-loader .loader-progress{
+	height: 8px;
+	border-radius: 15px;
+	max-width: 200px;
+	margin: 0 auto;
+	display: block;
+	background: #ecf0f4;
+	overflow: hidden;
+}
+.pre-loader .bar{
+	width: 0%;
+	height: 8px;
+	display: block;
+	background: #1b00ff;
+}
+.pre-loader .percent{
+	text-align: center;
+	font-size: 24px;
+	display: none;
+}
+.pre-loader .loading-text{
+	text-align: center;
+	font-size: 18px;
+	font-weight: 500;
+	padding-top: 15px;
+}
+.bg_1{
+  background-image: url('../images/pattern/1.png');
+  background-repeat: repeat;
+}
+.bg_2{
+  background-image: url('../images/pattern/2.png');
+  background-repeat: repeat;
+}
+.bg_3{
+  background-image: url('../images/pattern/3.png');
+  background-repeat: repeat;
+}
+.bg_4{
+  background-image: url('../images/pattern/4.png');
+  background-repeat: repeat;
+}
+.bg_5{
+  background-image: url('../images/pattern/5.png');
+  background-repeat: repeat;
+}
+.bg_6{
+  background-image: url('../images/pattern/6.png');
+  background-repeat: repeat;
+}
+.bg_7{
+  background-image: url('../images/pattern/7.png');
+  background-repeat: repeat;
+}
+.bg_8{
+  background-image: url('../images/pattern/8.png');
+  background-repeat: repeat;
+}
+#btn-back-to-top {
+position: fixed;
+bottom: 20px;
+right: 20px;
+display: none;
+}
+/* .bg_2{
+  opacity: 0.8;
+  background-image:  linear-gradient(135deg, #000000 25%, transparent 25%), linear-gradient(225deg, #000000 25%, transparent 25%), linear-gradient(45deg, #000000 25%, transparent 25%), linear-gradient(315deg, #000000 25%, #ffffff 25%);
+  background-position:  10px 0, 10px 0, 0 0, 0 0;
+  background-size: 20px 20px;
+  background-repeat: repeat;
+}
+.bg_3{
+  opacity: 0.8;
+  background-image:  linear-gradient(#000000 2px, transparent 2px), linear-gradient(90deg, #000000 2px, transparent 2px), linear-gradient(#000000 1px, transparent 1px), linear-gradient(90deg, #000000 1px, #ffffff 1px);
+  background-size: 50px 50px, 50px 50px, 10px 10px, 10px 10px;
+  background-position: -2px -2px, -2px -2px, -1px -1px, -1px -1px;
+}
+.bg_4{
+  opacity: 0.8;
+  background-image:  linear-gradient(30deg, #000000 12%, transparent 12.5%, transparent 87%, #000000 87.5%, #000000), linear-gradient(150deg, #000000 12%, transparent 12.5%, transparent 87%, #000000 87.5%, #000000), linear-gradient(30deg, #000000 12%, transparent 12.5%, transparent 87%, #000000 87.5%, #000000), linear-gradient(150deg, #000000 12%, transparent 12.5%, transparent 87%, #000000 87.5%, #000000), linear-gradient(60deg, #00000077 25%, transparent 25.5%, transparent 75%, #00000077 75%, #00000077), linear-gradient(60deg, #00000077 25%, transparent 25.5%, transparent 75%, #00000077 75%, #00000077);
+  background-size: 20px 35px;
+  background-position: 0 0, 0 0, 10px 18px, 10px 18px, 0 0, 10px 18px;
+}
+.bg_5{
+  opacity: 0.8;
+  background-image: linear-gradient(to right, #000000, #000000 5px, #ffffff 5px, #ffffff );
+  background-size: 10px 100%;
+}
+.bg_6{
+  opacity: 0.8;
+  background-image: linear-gradient(0deg, #ffffff 50%, #000000 50%);
+  background-size: 10px 10px;
+}
+.bg_7{
+  opacity: 0.8;
+  background-size: 10px 10px;
+  background-image: repeating-linear-gradient(45deg, #000000 0, #000000 1px, #ffffff 0, #ffffff 50%);
+}
+.bg_8{
+  opacity: 0.8;
+  background-image:  repeating-linear-gradient(45deg, #000000 25%, transparent 25%, transparent 75%, #000000 75%, #000000), repeating-linear-gradient(45deg, #000000 25%, #ffffff 25%, #ffffff 75%, #000000 75%, #000000);
+  background-position: 0 0, 10px 10px;
+  background-size: 20px 20px;
+} */
