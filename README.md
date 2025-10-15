@@ -1,3 +1,3 @@
 # Pavement
 
-a system to monitor graft pavement activity using javascript, php and mysql database
+a system to monitor pavement activity using bootstrap, javascript, php and mysql database
